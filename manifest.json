@@ -1,0 +1,22 @@
+﻿{
+  "short_name": "Ibu Cerdas",
+  "name": "Ibu Cerdas - Catatan Keuangan Harian Keluarga",
+  "description": "Aplikasi pencatat keuangan harian keluarga yang simpel, aesthetic, dan ringan untuk Ibu Hebat.",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3135/3135715.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3135/3135715.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "./index.html",
+  "background_color": "#FFFBF7",
+  "theme_color": "#FDA4AF",
+  "display": "standalone",
+  "orientation": "portrait"
+}
